@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   description: 'Platform keberlanjutan untuk membantu Anda menjalani gaya hidup ramah lingkungan. Lacak emisi karbon, pelajari aksi iklim, dan berkolaborasi untuk bumi.',
   icons: {
     icon: [
-      { url: '/icon.svg', type: 'image/svg+xml' },
+      { url: '', type: 'image/svg+xml' },
     ],
     apple: '/apple-icon.png',
   },
