@@ -50,26 +50,53 @@ export function Navbar() {
         {/* Logo */}
         <a href="/" style={{ display: 'flex', alignItems: 'center', gap: '8px', textDecoration: 'none', position: 'absolute', left: '20px' }}>
           <div style={{
-            width: '28px',
-            height: '28px',
-            borderRadius: '7.5px',
-            background: 'linear-gradient(135deg, #618764, #9CB080)',
+            width: '32px',
+            height: '32px',
+            borderRadius: '9px',
+            background: 'rgba(255, 255, 255, 0.1)',
+            backdropFilter: 'blur(8px)',
+            border: '1px solid rgba(255, 255, 255, 0.15)',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
             flexShrink: 0,
           }}>
-            <span style={{ color: '#fff', fontSize: '13px', fontWeight: 700 }}>G</span>
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              style={{ display: 'block' }}
+            >
+              <path
+                d="M2 22C2 22 10 21 15 16C20 11 22 4 22 4C22 4 15 6 10 11C5 16 2 22 2 22Z"
+                fill="url(#leafGradNav)"
+              />
+              <path
+                d="M2 22C2 22 7 15 12 13"
+                stroke="#ffffff"
+                strokeWidth="1.5"
+                strokeLinecap="round"
+                opacity="0.85"
+              />
+              <defs>
+                <linearGradient id="leafGradNav" x1="2" y1="22" x2="22" y2="4" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stopColor="#618764" />
+                  <stop offset="100%" stopColor="#9CB080" />
+                </linearGradient>
+              </defs>
+            </svg>
           </div>
           <span style={{
             color: '#ffffff',
             fontFamily: "'Inter Tight', sans-serif",
-            fontSize: '17px',
+            fontSize: '18px',
             fontWeight: 700,
-            letterSpacing: '-0.009em',
+            letterSpacing: '-0.01em',
             textShadow: '0 1px 4px rgba(0,0,0,0.3)',
           }}>
-            Go Green
+            Hijau
           </span>
         </a>
 

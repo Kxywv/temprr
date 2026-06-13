@@ -53,23 +53,50 @@ export function Footer() {
         <div style={{ marginBottom: '48px' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '12px' }}>
             <div style={{
-              width: '28px',
-              height: '28px',
-              borderRadius: '7.5px',
-              background: 'linear-gradient(135deg, #618764, #9CB080)',
+              width: '32px',
+              height: '32px',
+              borderRadius: '9px',
+              background: 'rgba(97, 135, 100, 0.15)',
+              border: '1px solid rgba(97, 135, 100, 0.25)',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
+              flexShrink: 0,
             }}>
-              <span style={{ color: '#fff', fontSize: '13px', fontWeight: 700 }}>G</span>
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                style={{ display: 'block' }}
+              >
+                <path
+                  d="M2 22C2 22 10 21 15 16C20 11 22 4 22 4C22 4 15 6 10 11C5 16 2 22 2 22Z"
+                  fill="url(#leafGradFooter)"
+                />
+                <path
+                  d="M2 22C2 22 7 15 12 13"
+                  stroke="#ffffff"
+                  strokeWidth="1.5"
+                  strokeLinecap="round"
+                  opacity="0.85"
+                />
+                <defs>
+                  <linearGradient id="leafGradFooter" x1="2" y1="22" x2="22" y2="4" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stopColor="#618764" />
+                    <stop offset="100%" stopColor="#9CB080" />
+                  </linearGradient>
+                </defs>
+              </svg>
             </div>
             <span style={{
-              fontSize: '17px',
+              fontSize: '18px',
               fontWeight: 700,
-              letterSpacing: '-0.009em',
+              letterSpacing: '-0.01em',
               color: '#273338',
             }}>
-              Go Green
+              Hijau
             </span>
           </div>
           <p style={{
@@ -146,7 +173,7 @@ export function Footer() {
             margin: 0,
             letterSpacing: '-0.005em',
           }}>
-            © {currentYear} Go Green. Semua hak dilindungi.
+            © {currentYear} Hijau. Semua hak dilindungi.
           </p>
           <p style={{
             fontSize: '13px',

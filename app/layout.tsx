@@ -10,8 +10,8 @@ const interTight = Inter_Tight({
 })
 
 export const metadata: Metadata = {
-  title: 'Go Green — Gaya Hidup Hijau untuk Masa Depan',
-  description: 'Platform keberlanjutan untuk membantu Anda menjalani gaya hidup ramah lingkungan. Lacak jejak karbon, bergabung dengan komunitas global, dan mulai perjalanan hijau Anda hari ini.',
+  title: 'Hijau — Gaya Hidup Berkelanjutan untuk Masa Depan',
+  description: 'Platform keberlanjutan untuk membantu Anda menjalani gaya hidup ramah lingkungan. Lacak emisi karbon, pelajari aksi iklim, dan berkolaborasi untuk bumi.',
   icons: {
     icon: [
       { url: '/icon.svg', type: 'image/svg+xml' },
