@@ -2,20 +2,20 @@
 
 const features = [
   {
-    title: 'Pelacakan Jejak Karbon',
-    description: 'Monitor dan kurangi jejak karbon Anda dengan analitik mendalam dan rekomendasi personal yang disesuaikan dengan kebiasaan harian Anda.',
+    title: 'Pemantauan Jejak Karbon',
+    description: 'Pahami dampak nyata aktivitas harian Anda terhadap iklim. Dengan data yang jelas, Anda dapat mengambil langkah konkret untuk mengurangi emisi dan berkontribusi pada target iklim nasional.',
   },
   {
-    title: 'Komunitas Global',
-    description: 'Terhubung dengan jutaan orang yang peduli lingkungan di seluruh dunia. Berbagi tips, tantangan, dan pencapaian bersama komunitas yang mendukung.',
+    title: 'Edukasi & Kesadaran Lingkungan',
+    description: 'Pelajari kondisi nyata krisis iklim, deforestasi, dan polusi laut melalui konten berbasis data ilmiah. Pengetahuan adalah langkah pertama menuju perubahan yang bermakna.',
   },
   {
-    title: 'Energi Terbarukan',
-    description: 'Pelajari cara menggunakan energi bersih dan ramah lingkungan untuk rumah Anda. Panduan langkah demi langkah dari para ahli keberlanjutan.',
+    title: 'Transisi Energi Bersih',
+    description: 'Dukung percepatan penggunaan energi surya, angin, dan sumber terbarukan lainnya. Indonesia memiliki potensi 3.600+ GW energi bersih yang belum sepenuhnya dimanfaatkan.',
   },
   {
-    title: 'Dampak Global Nyata',
-    description: 'Lihat bagaimana kontribusi kecil Anda membuat perbedaan nyata untuk planet kita. Laporan dampak mingguan dan bulanan yang terukur.',
+    title: 'Gerakan Restorasi Bersama',
+    description: 'Ikut serta dalam program reforestasi, rehabilitasi mangrove, dan pemulihan lahan gambut yang dijalankan bersama komunitas lokal dan mitra konservasi di seluruh Indonesia.',
   },
 ]
 
@@ -51,7 +51,7 @@ export function Features() {
             color: '#618764',
             marginBottom: '16px',
           }}>
-            Fitur Platform
+            Pilar Aksi Nyata
           </p>
           <h2 style={{
             fontSize: 'clamp(32px, 4vw, 45px)',
@@ -61,7 +61,7 @@ export function Features() {
             color: '#273338',
             marginBottom: '20px',
           }}>
-            Semua yang Anda butuhkan untuk hidup berkelanjutan
+            Cara Kami Mewujudkan Perubahan untuk Bumi
           </h2>
           <p style={{
             fontSize: '17px',
@@ -70,7 +70,7 @@ export function Features() {
             letterSpacing: '-0.009em',
             color: '#618764',
           }}>
-            Satu platform lengkap untuk memulai dan mempertahankan gaya hidup hijau Anda.
+            Melalui edukasi, monitoring emisi, dan kolaborasi global, kami memberdayakan setiap individu untuk mengambil tindakan nyata dalam menjaga keberlanjutan planet.
           </p>
         </div>
 

@@ -207,20 +207,23 @@
     align-items: center;
     gap: 8px;
     padding: 14px 28px;
-    background-color: transparent;
+    background-color: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
     color: #ffffff;
     font-size: 15px;
     font-weight: 400;
     letter-spacing: -0.009em;
     border-radius: 9999px;
-    border: 1.5px solid rgba(255,255,255,0.5);
+    border: 1.5px solid rgba(255,255,255,0.25);
     cursor: pointer;
-    transition: border-color 0.15s ease, background-color 0.15s ease;
+    transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
     text-decoration: none;
   }
   .btn-ghost-white:hover {
-    border-color: rgba(255,255,255,0.85);
-    background-color: rgba(255,255,255,0.08);
+    border-color: rgba(255,255,255,0.6);
+    background-color: rgba(255, 255, 255, 0.18);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
   }
   .btn-ghost-dark {
     display: inline-flex;
