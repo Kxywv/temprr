@@ -1,0 +1,285 @@
+/* ─── Google Fonts ─────────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400&display=swap');
+
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+/* ─── Tailwind v4 Theme ─────────────────────────────────────── */
+@theme inline {
+  /* Colors — Go Green Palette */
+  --color-sage:            #9CB080;   /* sage green — light accent */
+  --color-primary:         #618764;   /* medium green — brand primary */
+  --color-forest:          #2B5748;   /* dark forest green — deep accent */
+  --color-ink:             #273338;   /* near black — text / dark UI */
+  --color-pure-black:      #000000;
+  --color-muted-green:     #6b8f6e;   /* muted green for zinc-gray role */
+  --color-ash-gray:        #a1a1aa;
+  --color-mist-gray:       #e4e4e7;
+  --color-fog-gray:        #f0f4ef;   /* very light green-tinted surface */
+  --color-paper-white:     #ffffff;
+
+  /* Typography — Font Families */
+  --font-sans:  'Inter Tight', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono:  'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-heading: var(--font-sans);
+
+  /* Typography — Scale */
+  --text-caption:       11px;
+  --leading-caption:    1.5;
+  --tracking-caption:   -0.005em;
+
+  --text-body:          15px;
+  --leading-body:       1.5;
+  --tracking-body:      -0.005em;
+
+  --text-body-lg:       17px;
+  --leading-body-lg:    1.4;
+  --tracking-body-lg:   -0.009em;
+
+  --text-subheading:    19px;
+  --leading-subheading: 1.4;
+  --tracking-subheading: -0.009em;
+
+  --text-heading-sm:    22px;
+  --leading-heading-sm: 1.25;
+  --tracking-heading-sm: -0.012em;
+
+  --text-heading:       30px;
+  --leading-heading:    1.2;
+  --tracking-heading:   -0.013em;
+
+  --text-heading-lg:    45px;
+  --leading-heading-lg: 1.13;
+  --tracking-heading-lg: -0.015em;
+
+  --text-display:       66px;
+  --leading-display:    1;
+  --tracking-display:   -0.025em;
+
+  /* Spacing */
+  --spacing-4:  4px;
+  --spacing-8:  8px;
+  --spacing-16: 16px;
+  --spacing-24: 24px;
+  --spacing-28: 28px;
+  --spacing-60: 60px;
+
+  /* Border Radius */
+  --radius-sm:       5px;
+  --radius-md:       7.5px;
+  --radius-lg:       15px;
+  --radius-xl:       22px;
+  --radius-full:     9999px;
+
+  --radius-cards:    15px;
+  --radius-icons:    7.5px;
+  --radius-pills:    9999px;
+  --radius-navbar:   15px;
+  --radius-buttons:  9999px;
+  --radius-smallcards: 5px;
+
+  /* Shadows */
+  --shadow-subtle: rgba(0, 0, 0, 0.05) 0px 2px 2px 0px;
+
+  /* Surfaces (semantic aliases) */
+  --color-background: #ffffff;
+  --color-foreground: #273338;
+  --color-card:       #ffffff;
+  --color-card-foreground: #273338;
+  --color-muted:      #f0f4ef;
+  --color-muted-foreground: #618764;
+  --color-border:     #d8e4d4;
+  --color-primary:    #618764;
+  --color-primary-foreground: #ffffff;
+  --color-secondary:  #9CB080;
+  --color-secondary-foreground: #273338;
+  --color-accent:     #2B5748;
+  --color-accent-foreground: #ffffff;
+  --color-destructive: #dc2626;
+  --color-input:      #d8e4d4;
+  --color-ring:       #618764;
+  --radius: 15px;
+}
+
+/* ─── CSS Custom Properties ─────────────────────────────────── */
+:root {
+  color-scheme: light;
+
+  /* Layout */
+  --page-max-width: 1200px;
+  --section-gap:    75px;
+  --card-padding:   19px;
+  --element-gap:    11px;
+
+  /* Gradient */
+  --gradient-green: linear-gradient(88deg, #2B5748, #618764 90%, #9CB080);
+}
+
+/* ─── Base Layer ─────────────────────────────────────────────── */
+@layer base {
+  * {
+    @apply border-[#d8e4d4] outline-[#618764]/50;
+    box-sizing: border-box;
+  }
+  html {
+    font-family: 'Inter Tight', ui-sans-serif, system-ui, sans-serif;
+    background-color: #ffffff;
+    color: #273338;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    background-color: #ffffff;
+    color: #273338;
+    font-size: 15px;
+    line-height: 1.5;
+    letter-spacing: -0.005em;
+  }
+
+  /* Typography Scale Utilities */
+  .text-display {
+    font-size: 66px;
+    line-height: 1.0;
+    letter-spacing: -0.025em;
+    font-weight: 400;
+  }
+  .text-heading-lg {
+    font-size: 45px;
+    line-height: 1.13;
+    letter-spacing: -0.015em;
+    font-weight: 400;
+  }
+  .text-heading {
+    font-size: 30px;
+    line-height: 1.2;
+    letter-spacing: -0.013em;
+    font-weight: 400;
+  }
+  .text-heading-sm {
+    font-size: 22px;
+    line-height: 1.25;
+    letter-spacing: -0.012em;
+  }
+  .text-subheading {
+    font-size: 19px;
+    line-height: 1.4;
+    letter-spacing: -0.009em;
+  }
+  .text-body-lg {
+    font-size: 17px;
+    line-height: 1.4;
+    letter-spacing: -0.009em;
+  }
+  .text-body {
+    font-size: 15px;
+    line-height: 1.5;
+    letter-spacing: -0.005em;
+  }
+  .text-caption {
+    font-size: 11px;
+    line-height: 1.5;
+    letter-spacing: -0.005em;
+  }
+
+  /* Pill Button Base */
+  .btn-coral {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 28px;
+    background-color: #618764;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: -0.009em;
+    border-radius: 9999px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    text-decoration: none;
+  }
+  .btn-coral:hover {
+    background-color: #2B5748;
+  }
+  .btn-ghost-white {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 28px;
+    background-color: transparent;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: -0.009em;
+    border-radius: 9999px;
+    border: 1.5px solid rgba(255,255,255,0.5);
+    cursor: pointer;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+    text-decoration: none;
+  }
+  .btn-ghost-white:hover {
+    border-color: rgba(255,255,255,0.85);
+    background-color: rgba(255,255,255,0.08);
+  }
+  .btn-ghost-dark {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 24px;
+    background-color: transparent;
+    color: #273338;
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: -0.009em;
+    border-radius: 9999px;
+    border: 1.5px solid #d8e4d4;
+    cursor: pointer;
+    transition: border-color 0.15s ease;
+    text-decoration: none;
+  }
+  .btn-ghost-dark:hover {
+    border-color: #618764;
+  }
+}
+
+/* ─── Floating Leaves Animation ─────────────────────────────── */
+@keyframes leaf-drift {
+  0% {
+    transform: translateX(0) translateY(0px) rotate(0deg) scale(1);
+    opacity: 0;
+  }
+  5%  { opacity: 1; }
+  20% { transform: translateX(-20vw) translateY(-30px) rotate(45deg) scale(0.95); }
+  40% { transform: translateX(-40vw) translateY(20px)  rotate(100deg) scale(1.02); }
+  60% { transform: translateX(-60vw) translateY(-15px) rotate(160deg) scale(0.98); }
+  80% { transform: translateX(-80vw) translateY(25px)  rotate(220deg) scale(1); }
+  95% { opacity: 0.6; }
+  100% {
+    transform: translateX(-110vw) translateY(10px) rotate(280deg) scale(0.9);
+    opacity: 0;
+  }
+}
+
+.leaf {
+  position: absolute;
+  right: -60px;
+  pointer-events: none;
+  animation: leaf-drift linear infinite;
+  will-change: transform, opacity;
+}
+
+/* ─── Section Reveal Animation ───────────────────────────────── */
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.fade-up {
+  animation: fade-up 0.7s ease forwards;
+}
+
+/* ─── Counter Number Animation ───────────────────────────────── */
+@keyframes count-in {
+  from { opacity: 0; transform: scale(0.85); }
+  to   { opacity: 1; transform: scale(1); }
+}
