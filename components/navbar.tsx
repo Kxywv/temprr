@@ -1,6 +1,7 @@
 'use client'
 
 import { useState, useEffect } from 'react'
+import { usePathname } from 'next/navigation'
 
 const navLinks = [
   { label: 'Beranda', href: '#' },
@@ -11,6 +12,8 @@ const navLinks = [
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false)
+  const pathname = usePathname()
+  const isRoot = pathname === '/'
 
   useEffect(() => {
     const handleScroll = () => setScrolled(window.scrollY > 60)
@@ -31,7 +34,8 @@ export function Navbar() {
           padding: '12px 20px',
           display: 'flex',
           alignItems: 'center',
-          gap: '32px',
+          justifyContent: 'center',
+          position: 'relative',
           maxWidth: '900px',
           width: '100%',
           border: scrolled
@@ -44,7 +48,7 @@ export function Navbar() {
         }}
       >
         {/* Logo */}
-        <a href="/" style={{ display: 'flex', alignItems: 'center', gap: '8px', textDecoration: 'none', flexShrink: 0 }}>
+        <a href="/" style={{ display: 'flex', alignItems: 'center', gap: '8px', textDecoration: 'none', position: 'absolute', left: '20px' }}>
           <div style={{
             width: '28px',
             height: '28px',
@@ -53,6 +57,7 @@ export function Navbar() {
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
+            flexShrink: 0,
           }}>
             <span style={{ color: '#fff', fontSize: '13px', fontWeight: 700 }}>G</span>
           </div>
@@ -69,28 +74,46 @@ export function Navbar() {
         </a>
 
         {/* Nav Links — centered */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: '28px', flex: 1, justifyContent: 'center' }}
+        <div style={{ display: 'flex', alignItems: 'center', gap: '28px', justifyContent: 'center' }}
           className="hidden md:flex">
-          {navLinks.map((link) => (
-            <a
-              key={link.label}
-              href={link.href}
-              onClick={link.href === '#' ? (e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }) } : undefined}
-              style={{
-                color: 'rgba(255,255,255,0.75)',
-                fontSize: '15px',
-                fontWeight: 400,
-                letterSpacing: '-0.005em',
-                textDecoration: 'none',
-                transition: 'color 0.15s ease',
-                textShadow: '0 1px 3px rgba(0,0,0,0.25)',
-              }}
-              onMouseEnter={e => (e.currentTarget.style.color = '#fff')}
-              onMouseLeave={e => (e.currentTarget.style.color = 'rgba(255,255,255,0.75)')}
-            >
-              {link.label}
-            </a>
-          ))}
+          {navLinks.map((link) => {
+            const targetHref = isRoot ? link.href : (link.href === '#' ? '/' : `/${link.href}`)
+            return (
+              <a
+                key={link.label}
+                href={targetHref}
+                onClick={(e) => {
+                  if (link.href === '#') {
+                    e.preventDefault()
+                    if (isRoot) {
+                      window.scrollTo({ top: 0, behavior: 'smooth' })
+                    } else {
+                      window.location.href = '/'
+                    }
+                  } else if (isRoot) {
+                    e.preventDefault()
+                    const targetElement = document.querySelector(link.href)
+                    if (targetElement) {
+                      targetElement.scrollIntoView({ behavior: 'smooth' })
+                    }
+                  }
+                }}
+                style={{
+                  color: 'rgba(255,255,255,0.75)',
+                  fontSize: '15px',
+                  fontWeight: 400,
+                  letterSpacing: '-0.005em',
+                  textDecoration: 'none',
+                  transition: 'color 0.15s ease',
+                  textShadow: '0 1px 3px rgba(0,0,0,0.25)',
+                }}
+                onMouseEnter={e => (e.currentTarget.style.color = '#fff')}
+                onMouseLeave={e => (e.currentTarget.style.color = 'rgba(255,255,255,0.75)')}
+              >
+                {link.label}
+              </a>
+            )
+          })}
         </div>
 
 

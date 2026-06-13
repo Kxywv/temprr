@@ -105,7 +105,7 @@ export function CTA() {
 
             {/* CTA + Trust row */}
             <div style={{ display: 'flex', alignItems: 'flex-start', flexDirection: 'column', gap: '16px' }}>
-              <a href="#dampak" className="btn-coral" style={{ alignSelf: 'flex-start' }}>
+              <a href="/cara-berkontribusi" className="btn-coral" style={{ alignSelf: 'flex-start' }}>
                 Pelajari Cara Berkontribusi
                 <ArrowRight size={16} strokeWidth={2.5} />
               </a>
